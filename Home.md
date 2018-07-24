@@ -20,7 +20,7 @@ Users will open the app and see almost of all the different BART train lines. Af
 * TrainSelectionTableView
 * TripSelectionView
 * AlarmSelectionView
-...?
+* ...?
 
 ## Controllers
 * TrainSelectionTableViewController 
@@ -33,18 +33,20 @@ Users will open the app and see almost of all the different BART train lines. Af
 # Weekly Milestone
 
 ## Week 4 - Usable Build
-Set up storyboards 
-Implement TrainSelectionTableViewController
-Implement TripSelectionViewController
-Implement AlarmSelectionViewController
+* Set up storyboards 
+* Implement TrainSelectionTableViewController
+* Implement TripSelectionViewController
+* Implement AlarmSelectionViewController
 
 ## Week 5 - Finish Features
-Make the alarm/notification work ??
-Finish features that weren't finished during the previous week
+* Make the alarm/notification work ??
+* Finish features that weren't finished during the previous week
 
 ## Week 6 - Polish
-Finalize layout and design 
-Push to App store
-App Description
-Screenshots
-Name
+* Finalize layout and design 
+* Push to App store
+* App Description
+* Screenshots
+* Name
+
+[Back to top ^](#)
