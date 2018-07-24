@@ -17,13 +17,13 @@ Users will open the app and see almost of all the different BART train lines. Af
   * alarmTime 
 
 ## Views 
-* TrainSelectionTableView
+* RouteSelectionTableView
 * TripSelectionView
 * AlarmSelectionView
 * ...?
 
 ## Controllers
-* TrainSelectionTableViewController 
+* RouteSelectionTableViewController 
 * TripSelectionViewController
 * AlarmSelectionViewController 
 
@@ -34,7 +34,7 @@ Users will open the app and see almost of all the different BART train lines. Af
 
 ## Week 4 - Usable Build
 * Set up storyboards 
-* Implement TrainSelectionTableViewController
+* Implement RouteSelectionTableViewController
 * Implement TripSelectionViewController
 * Implement AlarmSelectionViewController
 
